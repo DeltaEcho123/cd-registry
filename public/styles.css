@@ -1,0 +1,106 @@
+﻿:root {
+  color-scheme: light dark;
+  font-family: system-ui, sans-serif;
+  background: #f6f7f9;
+  color: #17202a;
+}
+
+body { margin: 0; }
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px 16px 64px;
+}
+
+h1 { margin: 0 0 4px; font-size: 2rem; }
+h2 { margin-top: 0; font-size: 1.15rem; }
+p { margin-top: 0; color: #57606a; }
+
+.card {
+  background: white;
+  border: 1px solid #d8dee4;
+  border-radius: 12px;
+  padding: 18px;
+  margin-top: 18px;
+}
+
+form, fieldset {
+  display: grid;
+  gap: 12px;
+}
+
+fieldset {
+  border: 1px solid #d8dee4;
+  border-radius: 8px;
+  margin: 0;
+  padding: 12px;
+}
+
+label { display: grid; gap: 6px; font-weight: 600; font-size: .9rem; }
+fieldset label { display: flex; gap: 8px; font-weight: 400; }
+
+input {
+  font: inherit;
+  padding: 10px;
+  border: 1px solid #afb8c1;
+  border-radius: 8px;
+}
+
+button {
+  font: inherit;
+  font-weight: 700;
+  padding: 11px 16px;
+  border: 0;
+  border-radius: 8px;
+  background: #0969da;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover { background: #0757ba; }
+
+.status {
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #fff8c5;
+  border: 1px solid #d4a72c;
+}
+
+.status.error { background: #ffebe9; border-color: #cf222e; }
+
+.entry {
+  display: flex;
+  gap: 12px;
+  align-items: baseline;
+  padding: 10px 0;
+  border-bottom: 1px solid #eaeef2;
+}
+
+.entry:last-child { border-bottom: 0; }
+
+.number {
+  min-width: 2.5rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  color: #57606a;
+}
+
+.title { font-weight: 650; }
+.artist { color: #57606a; }
+
+.remove {
+  margin-left: auto;
+  background: none;
+  color: #cf222e;
+  font-weight: 600;
+  padding: 4px 8px;
+}
+
+.muted { font-weight: 400; color: #57606a; }
+
+@media (max-width: 500px) {
+  .entry { flex-wrap: wrap; }
+  .remove { margin-left: 0; }
+}

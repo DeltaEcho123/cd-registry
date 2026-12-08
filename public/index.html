@@ -1,0 +1,55 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CD Registry</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>CD Registry</h1>
+      <p>Alphabetical catalogue of your CD collection.</p>
+    </header>
+
+    <section class="card">
+      <h2>Add an album</h2>
+      <form id="add-form">
+        <label>Artist
+          <input id="artist" required placeholder="Olivia Dean">
+        </label>
+
+        <fieldset>
+          <legend>Artist type</legend>
+          <label><input type="radio" name="artistType" value="person" checked> Person — sort by surname</label>
+          <label><input type="radio" name="artistType" value="group"> Group — sort by first significant word</label>
+        </fieldset>
+
+        <label>Manual sorting key <span class="muted">(optional)</span>
+          <input id="artistSortKey" placeholder="e.g. Dean">
+        </label>
+
+        <label>Album title
+          <input id="album" required placeholder="Messy">
+        </label>
+
+        <button type="submit">Add album</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Search</h2>
+      <input id="search" placeholder="Search artist or album">
+    </section>
+
+    <section class="card">
+      <h2>Catalogue</h2>
+      <div id="status" class="status" hidden></div>
+      <div id="catalogue" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
